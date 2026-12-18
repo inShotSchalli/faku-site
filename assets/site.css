@@ -1,6 +1,7 @@
 /* FakU. Kollektiv – Basis Schwarz/Weiß, Summer Rave im Vice-City-Look */
 @font-face{font-family:"Anton";src:url(fonts/anton.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Dela Gothic One";src:url(fonts/dela-gothic-one.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Mr Dafoe";src:url(fonts/mr-dafoe.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Barlow";src:url(fonts/barlow-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Barlow";src:url(fonts/barlow-600.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"Barlow";src:url(fonts/barlow-700.woff2) format("woff2");font-weight:700;font-display:swap}
@@ -94,7 +95,7 @@ a{color:inherit}
 .sr-teaser .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
 .sr-kicker{font:700 12px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sr-yellow);display:flex;gap:14px;align-items:center;margin:0 0 18px}
 .sr-kicker::before{content:"";width:20px;height:2px;background:currentColor}
-.sr-title{font:400 clamp(54px,7.6vw,104px)/.88 var(--display);text-transform:uppercase;font-style:normal;transform:skew(-8deg);transform-origin:left;margin:0;color:var(--sr-yellow);text-shadow:4px 4px 0 var(--sr-pink),8px 8px 0 rgba(0,0,0,.35)}
+.sr-title{font:400 clamp(44px,6vw,86px)/.95 "Dela Gothic One",var(--display);text-transform:uppercase;font-style:normal;transform:rotate(-4deg);transform-origin:left bottom;padding-top:.2em;margin:0;color:var(--sr-yellow);text-shadow:4px 4px 0 var(--sr-pink),8px 8px 0 rgba(0,0,0,.35)}
 .sr-title span{display:block}
 .sr-name{font:400 clamp(30px,3.6vw,46px)/1 "Dela Gothic One",var(--display);margin:22px 0 0;color:var(--sr-cyan);text-shadow:3px 3px 0 var(--sr-night)}
 .sr-name b{color:var(--sr-pink);font-weight:400}
@@ -105,13 +106,8 @@ a{color:inherit}
 .btn--sr:hover{background:var(--sr-pink);border-color:var(--sr-pink);color:#fff;box-shadow:4px 4px 0 var(--sr-cyan)}
 .btn--sr-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
 .btn--sr-ghost:hover{background:#fff;color:var(--sr-night)}
-.sr-art{position:relative;aspect-ratio:5/4}
-.sr-art .sun{position:absolute;left:50%;top:2%;width:64%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:
-  radial-gradient(circle,var(--sr-night) 0 18%,var(--sr-yellow) 18% 34%,var(--sr-cyan) 34% 50%,var(--sr-pink) 50% 66%,transparent 66%)}
-.sr-art .villa{position:absolute;left:-4%;bottom:0;width:108%;max-width:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 28%,#000 80%,transparent 100%),linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent 0,#000 28%,#000 80%,transparent 100%),linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-composite:intersect}
-.sr-art .ufo{position:absolute;right:4%;top:2%;width:18%;animation:float 6s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-12px) rotate(3deg)}}
-@media (prefers-reduced-motion:reduce){.sr-art .ufo{animation:none}}
+.sr-art{position:relative;aspect-ratio:10/7;box-shadow:8px 8px 0 var(--sr-cyan)}
+.sr-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 10%}
 
 /* Kollektiv */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:start;margin-top:56px}
@@ -169,20 +165,28 @@ a{color:inherit}
 
 /* ============ Summer Rave Seite ============ */
 .sr-page{background:var(--sr-night)}
-.sr-hero{position:relative;overflow:hidden;min-height:min(900px,100svh);display:flex;align-items:flex-end;background:
-  radial-gradient(80% 50% at 50% 78%,rgba(255,184,28,.55),transparent 60%),
-  linear-gradient(180deg,#0e0620 0%,var(--sr-purple) 34%,#9b1c86 58%,var(--sr-pink) 74%,var(--sr-orange) 88%,var(--sr-yellow) 100%)}
-.sr-hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 1px,transparent 1px 4px);pointer-events:none}
-.sr-hero .sun{position:absolute;left:50%;top:13%;width:min(560px,80vw);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,var(--sr-night) 0 16%,var(--sr-yellow) 16% 32%,var(--sr-cyan) 32% 48%,var(--sr-pink) 48% 64%,transparent 64%);opacity:.95}
-.sr-hero .villa{position:absolute;left:50%;bottom:0;width:max(1100px,100vw);transform:translateX(-50%);z-index:1;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 30%);mask-image:linear-gradient(180deg,transparent 0,#000 30%)}
-.sr-hero .ufo{position:absolute;right:8%;top:16%;width:clamp(80px,10vw,150px);z-index:2;animation:float 6s ease-in-out infinite}
-.sr-hero__fade{position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(0deg,var(--sr-night) 8%,rgba(20,10,38,.85) 40%,transparent);z-index:2}
-.sr-hero .wrap{position:relative;z-index:3;width:100%;padding-bottom:clamp(40px,6vw,72px);padding-top:120px}
-.sr-hero h1{margin:0;line-height:.9}
-.sr-hero h1 .a{display:block;font:400 clamp(44px,7vw,92px)/.9 "Dela Gothic One",var(--display);color:var(--sr-pink);text-shadow:4px 4px 0 var(--sr-night)}
-.sr-hero h1 .b{display:block;font:400 clamp(56px,10vw,150px)/.88 "Dela Gothic One",var(--display);color:var(--sr-cyan);text-shadow:5px 5px 0 var(--sr-night),9px 9px 0 rgba(255,46,147,.5)}
-.date-banner{display:inline-flex;align-items:center;gap:16px;margin:26px 0 0;padding:12px 22px;background:var(--sr-yellow);color:var(--sr-night);font:400 clamp(26px,3.6vw,48px)/1 var(--display);transform:skew(-8deg);box-shadow:6px 6px 0 var(--sr-pink)}
-.date-banner small{font:700 13px/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.sr-hero{position:relative;overflow:hidden;min-height:clamp(760px,calc(100svh - 80px),980px);display:flex;align-items:flex-end;background:var(--sr-night)}
+.sr-hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,rgba(20,10,38,0) 0 2px,rgba(20,10,38,.10) 2px 3px);pointer-events:none;z-index:1}
+.sr-hero__scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 100%}
+.sr-hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(36px,5vw,64px);padding-top:40px}
+.sr-logo{margin:0;line-height:1;transform:rotate(-8deg);transform-origin:left bottom;width:max-content}
+.sr-logo .s{display:block;font:400 clamp(76px,8vw,124px)/1 "Mr Dafoe",cursive;color:var(--sr-pink);text-shadow:0 0 12px var(--sr-pink),0 0 30px var(--sr-pink);position:relative;z-index:2;margin-bottom:-.42em;text-transform:none}
+.sr-logo .r{display:block;margin-left:.9em;font:400 clamp(64px,6.8vw,104px)/1 "Dela Gothic One",var(--display);text-transform:uppercase;background:linear-gradient(180deg,#1fb8cc 0%,#bff4fa 46%,#f4f4f0 50%,#ff2e93 54%,#9b1fd1 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:2px var(--sr-night);filter:drop-shadow(5px 5px 0 var(--sr-pink))}
+.sr-band{position:relative;display:inline-block;margin:34px 0 0;transform:rotate(-4deg);transform-origin:left}
+.sr-band::before{content:"";position:absolute;left:0;right:0;top:-12px;height:8px;background:linear-gradient(180deg,var(--sr-cyan) 0 4px,var(--sr-pink) 4px 8px)}
+.sr-band p{margin:0;padding:12px 64px 12px 24px;background:var(--sr-yellow);color:var(--sr-night);font:700 clamp(22px,2.6vw,34px)/1 var(--mono);text-transform:uppercase;box-shadow:6px 6px 0 var(--sr-night)}
+.sr-band img{position:absolute;right:-34px;top:-30px;width:clamp(64px,6vw,86px);height:auto;transform:rotate(14deg);filter:drop-shadow(5px 5px 0 var(--sr-night))}
+.sr-row{display:flex;flex-wrap:wrap;align-items:center;gap:26px 70px;margin-top:34px}
+.sr-row .sr-band{margin:0}
+.sr-row .sr-hero__actions{margin:0}
+.sr-info{margin:26px 0 0;font:700 13px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#f4f4f0}
+@media (max-width:720px){
+  .sr-hero{display:block;min-height:0}
+  .sr-hero__scene img{position:static;display:block;height:auto;aspect-ratio:1080/1500}
+  .sr-hero .wrap{margin-top:-58vw;padding-top:0}
+  .sr-band img{right:-22px}
+  .sr-row{gap:34px}
+}
 .sr-hero__actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
 
 .sr-sec{padding:clamp(64px,9vw,112px) 0;position:relative}
@@ -194,7 +198,7 @@ a{color:inherit}
 .floor:nth-child(2){border-color:var(--sr-pink);background:rgba(255,46,147,.06);box-shadow:6px 6px 0 rgba(255,46,147,.25)}
 .floor:nth-child(3){border-color:var(--sr-yellow);background:rgba(255,184,28,.06);box-shadow:6px 6px 0 rgba(255,184,28,.25)}
 .floor small{font:700 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7)}
-.floor h3{font:400 38px/1 var(--display);margin:14px 0 8px}
+.floor h3{font:400 30px/1.05 "Dela Gothic One",var(--display);margin:14px 0 8px}
 .floor p{margin:0;color:rgba(255,255,255,.78)}
 .sr-copy{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,80px);margin-top:56px;align-items:start}
 .sr-copy p{font-size:18px;color:rgba(255,255,255,.86);margin:0 0 18px;max-width:58ch}
@@ -208,17 +212,17 @@ a{color:inherit}
 .tgroup h3{font:700 13px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--sr-yellow);margin:0 0 18px}
 .tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .tcard{background:#0e0620;border:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column}
-.tcard img{width:100%;aspect-ratio:1054/1492;object-fit:cover}
+.tcard img{width:100%;height:auto;aspect-ratio:640/906;object-fit:cover}
 .tcard__body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
 .tcard__row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.tcard h4{margin:0;font:400 26px/1 var(--display)}
-.tcard .price{font:400 34px/1 "Dela Gothic One",var(--display);color:var(--sr-pink)}
+.tcard h4{margin:0;font:400 22px/1 "Dela Gothic One",var(--display)}
+.tcard .price{font:700 18px/1 var(--mono);text-transform:uppercase;color:var(--sr-yellow)}
 .tcard p{margin:0;color:rgba(255,255,255,.7);font-size:15px}
 .tcard .btn{margin-top:auto}
 .tag{display:inline-block;font:700 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:6px 8px;background:var(--sr-cyan);color:var(--sr-night)}
 .tag--best{background:var(--sr-yellow)}
 .shop{margin-top:56px;border:2px dashed rgba(255,255,255,.3);padding:32px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
-.shop h3{font:400 30px/1 var(--display);margin:0 0 8px}
+.shop h3{font:400 26px/1 "Dela Gothic One",var(--display);margin:0 0 8px}
 .shop p{margin:0;color:rgba(255,255,255,.75)}
 .pay--sr li{border-color:rgba(255,255,255,.3)}
 .info-list{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px}

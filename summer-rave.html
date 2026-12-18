@@ -34,18 +34,20 @@
 <main id="inhalt">
 
 <section class="sr-hero" aria-labelledby="sr-h1">
-  <div class="sun" aria-hidden="true"></div>
-  <img class="ufo" src="assets/sr/ufo.webp" alt="" aria-hidden="true">
-  <img class="villa" src="assets/sr/villa.webp" alt="" aria-hidden="true">
-  <div class="sr-hero__fade" aria-hidden="true"></div>
+  <picture class="sr-hero__scene">
+    <source media="(max-width:720px)" srcset="assets/sr/sr27-hero-m.webp" width="1080" height="1500">
+    <img src="assets/sr/sr27-hero.webp" alt="" width="2400" height="1300" fetchpriority="high">
+  </picture>
   <div class="wrap">
-    <p class="sr-kicker">Villa. Garten. Bass.</p>
-    <h1 id="sr-h1"><span class="a">FakU.</span><span class="b">Summer Rave</span></h1>
-    <p class="date-banner">2027 <small>Date coming soon</small></p>
-    <div class="sr-hero__actions">
-      <a class="btn btn--sr" href="#tickets">Tickets</a>
-      <a class="btn btn--sr-ghost" href="#infos">Infos &amp; Anreise</a>
+    <h1 id="sr-h1" class="sr-logo"><span class="sr-only">FakU. </span><span class="s">Summer</span> <span class="r">Rave</span></h1>
+    <div class="sr-row">
+      <div class="sr-band"><p>2027 / Datum folgt</p><img src="assets/sr/smiley-pink.svg" alt="" width="300" height="300"></div>
+      <div class="sr-hero__actions">
+        <a class="btn btn--sr" href="#tickets">Tickets</a>
+        <a class="btn btn--sr-ghost" href="#infos">Infos &amp; Anreise</a>
+      </div>
     </div>
+    <p class="sr-info">Day 14:00–23:00 / Night ab 22:00 bis Open End / Villa FakU., Amstetten / ab 18</p>
   </div>
 </section>
 
@@ -120,33 +122,33 @@
   <div class="wrap">
     <p class="sr-kicker">Limited Entry</p>
     <h2 class="sr-h2" id="tix-h">Tickets.</h2>
-    <div class="notice" role="status"><p><strong>Vorverkauf 2026 beendet.</strong> Danke an alle, die dabei waren. Der Termin für 2027 kommt zuerst in die WhatsApp-Community.</p></div>
+    <div class="notice" role="status"><p><strong>Vorverkauf 2027 startet bald.</strong> Termin, Preise und Early-Bird-Start kommen zuerst in die WhatsApp-Community.</p></div>
 
     <div class="tgroup">
       <h3>Early Bird</h3>
       <div class="tgrid">
         <article class="tcard">
-          <img src="assets/sr/ticket-early-bird-day.webp" alt="Ticketdesign Early Bird Day" width="560" height="793" loading="lazy">
+          <img src="assets/sr/ticket-early-bird-day.webp" alt="Ticketdesign Early Bird Day 2027" width="640" height="906" loading="lazy">
           <div class="tcard__body">
-            <div class="tcard__row"><h4>Day</h4><span class="price">15 €</span></div>
+            <div class="tcard__row"><h4>Day</h4><span class="price">folgt</span></div>
             <p>Outdoor Floor ab 14:00</p>
-            <a class="btn btn--sr" href="#shop" aria-disabled="true">Vorbei</a>
+            <a class="btn btn--sr" href="#shop" aria-disabled="true">Bald</a>
           </div>
         </article>
         <article class="tcard">
-          <img src="assets/sr/ticket-early-bird-night.webp" alt="Ticketdesign Early Bird Night" width="560" height="793" loading="lazy">
+          <img src="assets/sr/ticket-early-bird-night.webp" alt="Ticketdesign Early Bird Night 2027" width="640" height="906" loading="lazy">
           <div class="tcard__body">
-            <div class="tcard__row"><h4>Night</h4><span class="price">20 €</span></div>
+            <div class="tcard__row"><h4>Night</h4><span class="price">folgt</span></div>
             <p>Indoor Floor ab 22:00</p>
-            <a class="btn btn--sr" href="#shop" aria-disabled="true">Vorbei</a>
+            <a class="btn btn--sr" href="#shop" aria-disabled="true">Bald</a>
           </div>
         </article>
         <article class="tcard">
-          <img src="assets/sr/ticket-early-bird-combo.webp" alt="Ticketdesign Early Bird Kombi" width="560" height="793" loading="lazy">
+          <img src="assets/sr/ticket-early-bird-combo.webp" alt="Ticketdesign Early Bird Kombi 2027" width="640" height="906" loading="lazy">
           <div class="tcard__body">
-            <div class="tcard__row"><h4>Kombi <span class="tag tag--best">Best Value</span></h4><span class="price">30 €</span></div>
-            <p>Full Event Access, 14:00 until late</p>
-            <a class="btn btn--sr" href="#shop" aria-disabled="true">Vorbei</a>
+            <div class="tcard__row"><h4>Kombi <span class="tag tag--best">Best Value</span></h4><span class="price">folgt</span></div>
+            <p>Day + Night, 14:00 bis Open End</p>
+            <a class="btn btn--sr" href="#shop" aria-disabled="true">Bald</a>
           </div>
         </article>
       </div>
@@ -156,27 +158,27 @@
       <h3>Regular</h3>
       <div class="tgrid">
         <article class="tcard">
-          <img src="assets/sr/ticket-regular-day.webp" alt="Ticketdesign Regular Day" width="560" height="793" loading="lazy">
+          <img src="assets/sr/ticket-regular-day.webp" alt="Ticketdesign Regular Day 2027" width="640" height="906" loading="lazy">
           <div class="tcard__body">
-            <div class="tcard__row"><h4>Day</h4><span class="price">20 €</span></div>
+            <div class="tcard__row"><h4>Day</h4><span class="price">folgt</span></div>
             <p>Outdoor Floor ab 14:00</p>
-            <a class="btn btn--sr" href="#shop" aria-disabled="true">Vorbei</a>
+            <a class="btn btn--sr" href="#shop" aria-disabled="true">Bald</a>
           </div>
         </article>
         <article class="tcard">
-          <img src="assets/sr/ticket-regular-night.webp" alt="Ticketdesign Regular Night" width="560" height="793" loading="lazy">
+          <img src="assets/sr/ticket-regular-night.webp" alt="Ticketdesign Regular Night 2027" width="640" height="906" loading="lazy">
           <div class="tcard__body">
-            <div class="tcard__row"><h4>Night</h4><span class="price">25 €</span></div>
+            <div class="tcard__row"><h4>Night</h4><span class="price">folgt</span></div>
             <p>Indoor Floor ab 22:00</p>
-            <a class="btn btn--sr" href="#shop" aria-disabled="true">Vorbei</a>
+            <a class="btn btn--sr" href="#shop" aria-disabled="true">Bald</a>
           </div>
         </article>
         <article class="tcard">
-          <img src="assets/sr/ticket-regular-combo.webp" alt="Ticketdesign Regular Kombi" width="560" height="793" loading="lazy">
+          <img src="assets/sr/ticket-regular-combo.webp" alt="Ticketdesign Regular Kombi 2027" width="640" height="906" loading="lazy">
           <div class="tcard__body">
-            <div class="tcard__row"><h4>Kombi</h4><span class="price">40 €</span></div>
-            <p>Full Event Access, 14:00 until late</p>
-            <a class="btn btn--sr" href="#shop" aria-disabled="true">Vorbei</a>
+            <div class="tcard__row"><h4>Kombi</h4><span class="price">folgt</span></div>
+            <p>Day + Night, 14:00 bis Open End</p>
+            <a class="btn btn--sr" href="#shop" aria-disabled="true">Bald</a>
           </div>
         </article>
       </div>
@@ -209,7 +211,7 @@
     <p class="sr-kicker">Gut zu wissen</p>
     <h2 class="sr-h2" id="info-h">Infos &amp; Anreise.</h2>
     <ul class="info-list">
-      <li><span>Datum</span><span>Summer Rave 2027 – Date coming soon</span></li>
+      <li><span>Datum</span><span>Summer Rave 2027, Datum folgt</span></li>
       <li><span>Outdoor</span><span>14:00–23:00</span></li>
       <li><span>Indoor</span><span>ab 22:00 bis Open End</span></li>
       <li><span>Adresse</span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Agathastra%C3%9Fe+2%2C+3300+Amstetten" rel="noopener" target="_blank">Agathastraße 2–4, 3300 Amstetten</a></span></li>
