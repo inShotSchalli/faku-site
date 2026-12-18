@@ -305,3 +305,72 @@ a{color:inherit}
 /* Hinweis aus der Verwaltung */
 .hinweis-bar{background:var(--white);color:var(--black);font:700 14px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:11px 0;text-align:center;border-bottom:1px solid var(--line)}
 .hinweis-bar[hidden]{display:none}
+
+/* Summer Rave: HUD, Glitch, Ticker, Sticker, Mission passed, Minimap, Cheat */
+.sr-hud{position:absolute;top:clamp(18px,2.4vw,34px);right:var(--pad);z-index:2;text-align:right;font:700 13px/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:#f4f4f0}
+.sr-hud__stars{display:flex;justify-content:flex-end;gap:4px;font-size:clamp(22px,2vw,32px);color:var(--sr-yellow);text-shadow:2px 2px 0 var(--sr-night)}
+.sr-hud__stars span{animation:star 2.4s steps(1) infinite}
+.sr-hud__stars span:nth-child(2){animation-delay:.15s}.sr-hud__stars span:nth-child(3){animation-delay:.3s}.sr-hud__stars span:nth-child(4){animation-delay:.45s}.sr-hud__stars span:nth-child(5){animation-delay:.6s}
+@keyframes star{0%,85%{opacity:1}90%{opacity:.25}}
+.sr-hud__label{display:table;margin:8px 0 0 auto;padding:5px 8px;background:var(--sr-night)}
+.sr-eq{display:flex;justify-content:flex-end;align-items:flex-end;gap:4px;height:40px;margin-top:16px}
+.sr-eq i{display:block;width:7px;height:40px;background:var(--sr-cyan);transform-origin:bottom;animation:eq 1.1s ease-in-out infinite alternate}
+.sr-eq i:nth-child(3n+2){background:var(--sr-pink)}.sr-eq i:nth-child(3n){background:var(--sr-yellow)}
+.sr-eq i:nth-child(1){animation-delay:-.2s}.sr-eq i:nth-child(2){animation-delay:-.7s}.sr-eq i:nth-child(3){animation-delay:-.4s}.sr-eq i:nth-child(4){animation-delay:-.9s}.sr-eq i:nth-child(5){animation-delay:-.1s}.sr-eq i:nth-child(6){animation-delay:-.6s}.sr-eq i:nth-child(7){animation-delay:-.3s}.sr-eq i:nth-child(8){animation-delay:-.8s}
+@keyframes eq{0%{transform:scaleY(.25)}100%{transform:scaleY(1)}}
+.sr-hud__bpm{margin-top:8px;text-shadow:2px 2px 0 var(--sr-night)}
+.sr-logo .r{position:relative}
+.sr-logo .r::before,.sr-logo .r::after{content:attr(data-text);position:absolute;left:0;top:0;-webkit-text-stroke:0;clip-path:inset(100% 0 0 0);animation:glitch 5s steps(1) infinite}
+.sr-logo .r::before{color:var(--sr-cyan);-webkit-text-fill-color:var(--sr-cyan)}
+.sr-logo .r::after{color:var(--sr-pink);-webkit-text-fill-color:var(--sr-pink);animation-delay:.08s}
+@keyframes glitch{0%,90%{clip-path:inset(100% 0 0 0);transform:none}91%{clip-path:inset(15% 0 55% 0);transform:translate(-8px,0)}93%{clip-path:inset(62% 0 8% 0);transform:translate(8px,0)}95%{clip-path:inset(35% 0 40% 0);transform:translate(-4px,0)}97%{clip-path:inset(100% 0 0 0)}}
+.sr-ticker{position:relative;z-index:3;background:var(--sr-yellow);color:var(--sr-night);overflow:hidden;border-top:8px solid transparent;border-image:linear-gradient(180deg,var(--sr-cyan) 0 4px,var(--sr-pink) 4px 8px) 8 0 0 0}
+.sr-ticker__track{display:flex;width:max-content;animation:tick 38s linear infinite}
+.sr-ticker__track > div{display:flex;align-items:center;gap:26px;padding:14px 13px;font:700 16px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.sr-ticker b{color:#c8146a}
+@keyframes tick{to{transform:translateX(-50%)}}
+.floor{position:relative}
+.floor__sticker{position:absolute;z-index:2;top:-26px;right:-18px;width:86px!important;height:auto!important;aspect-ratio:auto!important;margin:0!important;transform:rotate(12deg);filter:drop-shadow(5px 5px 0 var(--sr-night))}
+.floor__sticker--glow{width:78px!important;filter:drop-shadow(0 0 8px var(--sr-cyan)) drop-shadow(0 0 20px var(--sr-cyan))}
+.floor__sticker--ufo{width:120px!important;top:-30px;transform:rotate(-10deg);animation:float 6s ease-in-out infinite}
+.sr-mp{margin:0;font:400 clamp(46px,7vw,104px)/.95 "Dela Gothic One",var(--display);text-transform:uppercase;color:var(--sr-yellow);text-shadow:5px 5px 0 #c8146a;transform:rotate(-4deg);transform-origin:left bottom;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .3em}
+.sr-mp__year{color:var(--sr-night);background:var(--sr-cyan);text-shadow:none;padding:0 .12em;box-shadow:6px 6px 0 var(--sr-pink)}
+.sr-respect{margin:26px 0 0;font:700 clamp(18px,2vw,26px)/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#f4f4f0}
+.tgroup h3 .stars{margin-left:12px;letter-spacing:3px;font-size:18px;color:var(--sr-yellow)}
+.tgroup h3 .stars i{font-style:normal;color:rgba(255,255,255,.22)}
+.sr-map{display:grid;grid-template-columns:150px 1fr;gap:30px;align-items:center;margin-top:44px;padding:26px 30px;border:2px solid var(--sr-cyan);box-shadow:6px 6px 0 var(--sr-pink);text-decoration:none;color:#fff;max-width:760px;transition:transform .15s}
+.sr-map:hover{transform:translate(-2px,-2px)}
+.sr-map small{display:block;font:700 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sr-yellow)}
+.sr-map strong{display:block;font:400 34px/1.05 "Dela Gothic One",var(--display);margin:12px 0 8px}
+.sr-map span span{color:rgba(255,255,255,.75)}
+.sr-map__me{transform-origin:76px 116px;animation:blip 1.4s ease-in-out infinite}
+@keyframes blip{50%{opacity:.35}}
+.sr-hero__scene--day{display:none}
+.sr-day .sr-hero__scene--day{display:block}
+.sr-day .sr-hero__scene--night{display:none}
+.sr-day .sr-hero{background:var(--sr-yellow)}
+.sr-day .sr-logo .s{text-shadow:3px 3px 0 var(--sr-night)}
+.sr-day .sr-logo .r{filter:drop-shadow(5px 5px 0 var(--sr-night))}
+.sr-day .sr-band::before{background:linear-gradient(180deg,var(--sr-pink) 0 4px,var(--sr-orange) 4px 8px)}
+.sr-day .sr-band p{background:var(--sr-night);color:var(--sr-yellow);box-shadow:6px 6px 0 var(--sr-pink)}
+.sr-day .sr-info{color:var(--sr-night)}
+.sr-day .sr-hero .btn--sr-ghost{color:var(--sr-night);border-color:var(--sr-night)}
+.sr-day .sr-hero .btn--sr-ghost:hover{background:var(--sr-night);color:#fff}
+.sr-day .sr-hero .btn--sr{background:var(--sr-night);border-color:var(--sr-night);color:var(--sr-yellow)}
+.sr-toast{position:fixed;left:50%;bottom:28px;z-index:90;transform:translateX(-50%) rotate(-3deg);background:var(--sr-night);color:var(--sr-yellow);font:700 15px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em;padding:14px 20px;box-shadow:6px 6px 0 var(--sr-pink);text-align:center}
+.sr-toast b{display:block;font:400 22px/1.1 "Dela Gothic One",var(--display);color:#fff;letter-spacing:0}
+.sr-toast[hidden]{display:none}
+@media (max-width:720px){
+  .sr-hud{top:12px}
+  .sr-hud__stars{font-size:18px}
+  .sr-eq{height:26px;margin-top:10px}.sr-eq i{width:5px;height:26px}
+  .sr-hud__label,.sr-hud__bpm{font-size:10px}
+  .floor__sticker{right:-6px;width:68px!important}
+  .floor__sticker--ufo{width:96px!important}
+  .sr-map{grid-template-columns:96px 1fr;gap:18px;padding:20px}
+  .sr-map svg{width:96px;height:96px}
+  .sr-map strong{font-size:26px}
+}
+@media (prefers-reduced-motion:reduce){
+  .sr-hud__stars span,.sr-eq i,.sr-logo .r::before,.sr-logo .r::after,.sr-ticker__track,.sr-map__me,.floor__sticker--ufo{animation:none}
+}

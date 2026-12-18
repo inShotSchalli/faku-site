@@ -34,13 +34,24 @@
 <main id="inhalt">
 
 <section class="sr-hero" aria-labelledby="sr-h1">
-  <picture class="sr-hero__scene">
+  <picture class="sr-hero__scene sr-hero__scene--day">
+    <source media="(max-width:720px)" srcset="assets/sr/sr27-hero-day-m.webp" width="1080" height="1500">
+    <source media="(min-aspect-ratio:21/10)" srcset="assets/sr/sr27-hero-day-wide.webp" width="3600" height="1300">
+    <img src="assets/sr/sr27-hero-day.webp" alt="" width="2400" height="1300" loading="lazy">
+  </picture>
+  <picture class="sr-hero__scene sr-hero__scene--night">
     <source media="(max-width:720px)" srcset="assets/sr/sr27-hero-m.webp" width="1080" height="1500">
     <source media="(min-aspect-ratio:21/10)" srcset="assets/sr/sr27-hero-wide.webp" width="3600" height="1300">
     <img src="assets/sr/sr27-hero.webp" alt="" width="2400" height="1300" fetchpriority="high">
   </picture>
+  <div class="sr-hud" aria-hidden="true">
+    <div class="sr-hud__stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+    <div class="sr-hud__label">Limited Entry</div>
+    <div class="sr-eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="sr-hud__bpm">130–150 BPM</div>
+  </div>
   <div class="wrap">
-    <h1 id="sr-h1" class="sr-logo"><span class="sr-only">FakU. </span><span class="s">Summer</span> <span class="r">Rave</span></h1>
+    <h1 id="sr-h1" class="sr-logo"><span class="sr-only">FakU. </span><span class="s">Summer</span> <span class="r" data-text="Rave">Rave</span></h1>
     <div class="sr-row">
       <div class="sr-band"><p>2027 / Datum folgt</p><img src="assets/sr/smiley-pink.svg" alt="" width="300" height="300"></div>
       <div class="sr-hero__actions">
@@ -52,14 +63,16 @@
   </div>
 </section>
 
+<div class="sr-ticker" aria-hidden="true"><div class="sr-ticker__track"><div><span>FakU. FM 33.00</span><b>★</b><span>House</span><b>★</b><span>Hardgroove</span><b>★</b><span>Trance</span><b>★</b><span>Bounce</span><b>★</b><span>Techno</span><b>★</b><span>Villa. Garten. Bass.</span><b>★</b><span>Cheat: ALOVELYDAY</span><b>★</b></div><div><span>FakU. FM 33.00</span><b>★</b><span>House</span><b>★</b><span>Hardgroove</span><b>★</b><span>Trance</span><b>★</b><span>Bounce</span><b>★</b><span>Techno</span><b>★</b><span>Villa. Garten. Bass.</span><b>★</b><span>Cheat: ALOVELYDAY</span><b>★</b></div></div></div>
+
 <section class="sr-sec" aria-labelledby="floors-h">
   <div class="wrap">
     <p class="sr-kicker">Zwei Floors, ein Tag</p>
     <h2 class="sr-h2" id="floors-h">Der Sommer kehrt zurück <span>nach Amstetten.</span></h2>
     <div class="floors">
-      <div class="floor"><img src="assets/sr/floor-outdoor.jpg" alt="Tanzende Menge am Outdoor Floor unter dem Sonnensegel" width="900" height="600" loading="lazy"><small>Outdoor Floor</small><h3>14:00–23:00</h3><p>House, Hardgroove, Trance. Sonne, Sonnenuntergang, kalte Drinks.</p></div>
-      <div class="floor"><img src="assets/sr/floor-indoor.jpg" alt="DJ unter dem leuchtenden FakU.-Logo am Indoor Floor" width="900" height="600" loading="lazy"><small>Indoor Floor</small><h3>ab 22:00</h3><p>Bounce, Hardgroove und Techno bis Open End.</p></div>
-      <div class="floor"><img src="assets/sr/floor-villa.jpg" alt="Die efeubewachsene Villa FakU. hinter dem Outdoor Floor" width="900" height="600" loading="lazy"><small>Location</small><h3>Villa FakU.</h3><p>Agathastraße 2–4, 3300 Amstetten. Garten und Vereinshaus.</p></div>
+      <div class="floor"><img class="floor__sticker" src="assets/sr/ring-sonne.svg" alt="" aria-hidden="true" width="300" height="300"><img src="assets/sr/floor-outdoor.jpg" alt="Tanzende Menge am Outdoor Floor unter dem Sonnensegel" width="900" height="600" loading="lazy"><small>Outdoor Floor</small><h3>14:00–23:00</h3><p>House, Hardgroove, Trance. Sonne, Sonnenuntergang, kalte Drinks.</p></div>
+      <div class="floor"><img class="floor__sticker floor__sticker--glow" src="assets/sr/pixelherz-cyan.svg" alt="" aria-hidden="true" width="280" height="240"><img src="assets/sr/floor-indoor.jpg" alt="DJ unter dem leuchtenden FakU.-Logo am Indoor Floor" width="900" height="600" loading="lazy"><small>Indoor Floor</small><h3>ab 22:00</h3><p>Bounce, Hardgroove und Techno bis Open End.</p></div>
+      <div class="floor"><img class="floor__sticker floor__sticker--ufo" src="assets/sr/ufo-night.svg" alt="" aria-hidden="true" width="320" height="130"><img src="assets/sr/floor-villa.jpg" alt="Die efeubewachsene Villa FakU. hinter dem Outdoor Floor" width="900" height="600" loading="lazy"><small>Location</small><h3>Villa FakU.</h3><p>Agathastraße 2–4, 3300 Amstetten. Garten und Vereinshaus.</p></div>
     </div>
     <div class="sr-copy">
       <div>
@@ -77,7 +90,8 @@
 <section class="sr-sec" aria-labelledby="gal-h">
   <div class="wrap">
     <p class="sr-kicker">Rückblick</p>
-    <h2 class="sr-h2" id="gal-h">So war <span>2026.</span></h2>
+    <h2 class="sr-mp" id="gal-h">Mission passed<span class="sr-mp__year">2026</span></h2>
+    <p class="sr-respect">Respect +</p>
     <div class="gallery">
       <img class="g-wide" src="assets/sr/g26-1.jpg" alt="Publikum im Garten der Villa am Nachmittag" width="1200" height="800" loading="lazy">
       <img src="assets/sr/g26-2.jpg" alt="Zwei Gäste tanzen ausgelassen" width="1200" height="800" loading="lazy">
@@ -102,7 +116,7 @@
 <section class="sr-sec" aria-labelledby="gal25-h">
   <div class="wrap">
     <p class="sr-kicker">Archiv</p>
-    <h2 class="sr-h2" id="gal25-h">Und <span>2025.</span></h2>
+    <h2 class="sr-h2" id="gal25-h">Throwback <span>2025.</span></h2>
     <div class="gallery">
       <img class="g-wide" src="assets/sr/g25-1.jpg" alt="Volle Wiese vor der efeubewachsenen Villa" width="1200" height="800" loading="lazy">
       <img src="assets/sr/g25-2.jpg" alt="Gäste vor dem Floor-Zelt im Garten" width="900" height="600" loading="lazy">
@@ -126,7 +140,7 @@
     <div class="notice" role="status"><p><strong>Vorverkauf 2027 startet bald.</strong> Termin, Preise und Early-Bird-Start kommen zuerst in die WhatsApp-Community.</p></div>
 
     <div class="tgroup">
-      <h3>Early Bird</h3>
+      <h3>Early Bird <span class="stars" aria-hidden="true">★★★★★</span></h3>
       <div class="tgrid">
         <article class="tcard">
           <img src="assets/sr/ticket-early-bird-day.webp" alt="Ticketdesign Early Bird Day 2027" width="640" height="906" loading="lazy">
@@ -156,7 +170,7 @@
     </div>
 
     <div class="tgroup">
-      <h3>Regular</h3>
+      <h3>Regular <span class="stars" aria-hidden="true">★★★<i>★★</i></span></h3>
       <div class="tgrid">
         <article class="tcard">
           <img src="assets/sr/ticket-regular-day.webp" alt="Ticketdesign Regular Day 2027" width="640" height="906" loading="lazy">
@@ -219,6 +233,10 @@
       <li><span>Einlass</span><span>ab 18, mit Ticket-QR-Code</span></li>
       <li><span>Kontakt</span><span><a href="mailto:crew@faku.at">crew@faku.at</a></span></li>
     </ul>
+    <a class="sr-map" href="https://www.google.com/maps/search/?api=1&amp;query=Agathastra%C3%9Fe+2%2C+3300+Amstetten" rel="noopener" target="_blank">
+      <svg viewBox="0 0 150 150" width="150" height="150" aria-hidden="true" focusable="false"><circle cx="75" cy="75" r="72" fill="#140a26" stroke="#f4f4f0" stroke-width="4"/><g stroke="#3b2a66" stroke-width="10" fill="none"><path d="M10 95 L140 70"/><path d="M60 8 L82 142"/></g><g stroke="#24164a" stroke-width="4"><path d="M20 40 L130 30"/><path d="M30 130 L120 118"/></g><rect x="64" y="58" width="24" height="18" fill="#ff2e93"/><polygon points="76,48 62,58 90,58" fill="#ff2e93"/><polygon class="sr-map__me" points="76,104 68,122 76,116 84,122" fill="#ffb81c"/><circle cx="75" cy="75" r="72" fill="none" stroke="#1fb8cc" stroke-width="2" stroke-dasharray="4 6"/><text x="75" y="21" text-anchor="middle" font-family="Space Mono,monospace" font-weight="700" font-size="15" fill="#f4f4f0">N</text></svg>
+      <span><small>Wegpunkt gesetzt</small><strong>Villa FakU.</strong><span>Agathastraße 2–4, 3300 Amstetten. Route in Google Maps öffnen.</span></span>
+    </a>
     <div class="wa">
       <div>
         <h2>Zuerst wissen, was kommt.</h2>
@@ -249,5 +267,7 @@
   </div>
 </footer>
 <script src="assets/tickets.js" defer></script>
+<script src="assets/summer.js" defer></script>
+<div class="sr-toast" role="status" aria-live="polite" hidden></div>
 </body>
 </html>
