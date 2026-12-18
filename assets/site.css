@@ -165,17 +165,17 @@ a{color:inherit}
 
 /* ============ Summer Rave Seite ============ */
 .sr-page{background:var(--sr-night)}
-.sr-hero{position:relative;overflow:hidden;min-height:clamp(760px,calc(100svh - 80px),980px);display:flex;align-items:flex-end;background:var(--sr-night)}
+.sr-hero{position:relative;overflow:hidden;min-height:clamp(820px,54.2vw,calc(100svh - 76px));display:flex;align-items:flex-end;background:var(--sr-night)}
 .sr-hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,rgba(20,10,38,0) 0 2px,rgba(20,10,38,.10) 2px 3px);pointer-events:none;z-index:1}
 .sr-hero__scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 100%}
 .sr-hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(36px,5vw,64px);padding-top:40px}
 .sr-logo{margin:0;line-height:1;transform:rotate(-8deg);transform-origin:left bottom;width:max-content}
-.sr-logo .s{display:block;font:400 clamp(76px,8vw,124px)/1 "Mr Dafoe",cursive;color:var(--sr-pink);text-shadow:0 0 12px var(--sr-pink),0 0 30px var(--sr-pink);position:relative;z-index:2;margin-bottom:-.42em;text-transform:none}
-.sr-logo .r{display:block;margin-left:.9em;font:400 clamp(64px,6.8vw,104px)/1 "Dela Gothic One",var(--display);text-transform:uppercase;background:linear-gradient(180deg,#1fb8cc 0%,#bff4fa 46%,#f4f4f0 50%,#ff2e93 54%,#9b1fd1 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:2px var(--sr-night);filter:drop-shadow(5px 5px 0 var(--sr-pink))}
+.sr-logo .s{display:block;font:400 clamp(76px,8vw,190px)/1 "Mr Dafoe",cursive;color:var(--sr-pink);text-shadow:0 0 12px var(--sr-pink),0 0 30px var(--sr-pink);position:relative;z-index:2;margin-bottom:-.42em;text-transform:none}
+.sr-logo .r{display:block;margin-left:.9em;font:400 clamp(64px,6.8vw,160px)/1 "Dela Gothic One",var(--display);text-transform:uppercase;background:linear-gradient(180deg,#1fb8cc 0%,#bff4fa 46%,#f4f4f0 50%,#ff2e93 54%,#9b1fd1 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:2px var(--sr-night);filter:drop-shadow(5px 5px 0 var(--sr-pink))}
 .sr-band{position:relative;display:inline-block;margin:34px 0 0;transform:rotate(-4deg);transform-origin:left}
 .sr-band::before{content:"";position:absolute;left:0;right:0;top:-12px;height:8px;background:linear-gradient(180deg,var(--sr-cyan) 0 4px,var(--sr-pink) 4px 8px)}
-.sr-band p{margin:0;padding:12px 64px 12px 24px;background:var(--sr-yellow);color:var(--sr-night);font:700 clamp(22px,2.6vw,34px)/1 var(--mono);text-transform:uppercase;box-shadow:6px 6px 0 var(--sr-night)}
-.sr-band img{position:absolute;right:-34px;top:-30px;width:clamp(64px,6vw,86px);height:auto;transform:rotate(14deg);filter:drop-shadow(5px 5px 0 var(--sr-night))}
+.sr-band p{margin:0;padding:12px 64px 12px 24px;background:var(--sr-yellow);color:var(--sr-night);font:700 clamp(22px,1.9vw,46px)/1 var(--mono);text-transform:uppercase;box-shadow:6px 6px 0 var(--sr-night)}
+.sr-band img{position:absolute;right:-34px;top:-30px;width:clamp(64px,5vw,120px);height:auto;transform:rotate(14deg);filter:drop-shadow(5px 5px 0 var(--sr-night))}
 .sr-row{display:flex;flex-wrap:wrap;align-items:center;gap:26px 70px;margin-top:34px}
 .sr-row .sr-band{margin:0}
 .sr-row .sr-hero__actions{margin:0}
